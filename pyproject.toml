@@ -1,0 +1,34 @@
+[project]
+name = "pdfbundle"
+version = "0.1.0"
+description = "A manual split into several PDFs, stored as one zip file with a JSON manifest (.manuel.zip)"
+readme = "README.md"
+authors = [
+    { name = "Cédric Lacharmoise", email = "36226707+clacharm@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+pdfbundle = "pdfbundle.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9.1.1", "pytest-cov>=7.0.0", "ruff>=0.17.1"]
+
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "C4", "SIM", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=pdfbundle --cov-report=term-missing --cov-branch"
