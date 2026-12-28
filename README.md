@@ -22,3 +22,7 @@ En Python : `pack(...)`, `Bundle(path)` (`.manifest`, `.parts`, `.open(name)`, `
 
 ## Développement
 `uv sync`, `uv run pytest` (couverture), `uv run ruff check .`. Aucune dépendance hors bibliothèque standard.
+
+## Licence
+
+GNU AGPL v3 ou ultérieure : voir [LICENSE](LICENSE).

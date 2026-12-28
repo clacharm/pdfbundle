@@ -1,6 +1,7 @@
 [project]
 name = "pdfbundle"
 version = "0.1.0"
+license = "AGPL-3.0-or-later"
 description = "A manual split into several PDFs, stored as one zip file with a JSON manifest (.manuel.zip)"
 readme = "README.md"
 authors = [
